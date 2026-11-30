@@ -1,4 +1,4 @@
-<h1 align="center">João Freittas</h1>
+<h1 align="center">João Freitas </h1>
 <h3 align="center">Desenvolvedor .NET &nbsp;·&nbsp; Arquitetura de Software &nbsp;·&nbsp; PRODESP | Secretaria da Fazenda SP</h3>
 
 <p align="center">

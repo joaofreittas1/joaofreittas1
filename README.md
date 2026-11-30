@@ -66,9 +66,5 @@ Focado em construir aplicações robustas, escaláveis e fáceis de manter, apli
 ## 📊 Estatísticas
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=joaofreittas1&theme=radical&no-frame=true&row=1&column=6" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=joaofreittas1&theme=radical&hide_border=true&locale=pt_BR&include_all_commits=true" />
 </p>

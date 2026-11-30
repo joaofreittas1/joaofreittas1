@@ -12,9 +12,7 @@
 
 ---
 
-## 👨‍💻 Sobre mim
-
-Desenvolvedor .NET com experiência em desenvolvimento de sistemas corporativos, atuando na **PRODESP** — empresa de tecnologia da **Secretaria da Fazenda do Estado de São Paulo**. Formado em **Ciências da Computação** e **Técnico em ADS**, atualmente cursando **Pós-graduação em Arquitetura de Software**.
+Desenvolvedor .NET com experiência em desenvolvimento de sistemas corporativos, atuando na **PRODESP** — empresa de tecnologia da **Secretaria da Fazenda do Estado de São Paulo**. Formado em **Ciências da Computação**, atualmente cursando **Pós-graduação em Arquitetura de Software**.
 
 Focado em construir aplicações robustas, escaláveis e fáceis de manter, aplicando os princípios da **Clean Architecture**, **DDD** e boas práticas de desenvolvimento de software.
 

@@ -68,6 +68,10 @@ Focado em construir aplicações robustas, escaláveis e fáceis de manter, apli
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=joaofreittas1&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaofreittas1&layout=compact&theme=radical&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=joaofreittas1&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaofreittas1&layout=compact&theme=radical&hide_border=true&langs_count=6" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=joaofreittas1&theme=radical&hide_border=true&locale=pt_BR" />
 </p>
